@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Build & release artifacts
+dist/
+build/
+release/
+*.zip
+*.tgz
+checksums.txt
+RELEASE_NOTES.md
+
+# Logs & caches
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.cache/
+coverage/
+
+# Platform & deployment
+.vercel/
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
